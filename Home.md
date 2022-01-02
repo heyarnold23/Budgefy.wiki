@@ -2,7 +2,7 @@
 This example will be based off of [Monefy](https://monefy.me/).
 
 Budgefy, a [Monefy](https://monefy.me/) clone, is a website that allows people to manage their money/budget and track their expenses. 
-## [MVP Feature List]()
+## [MVP Feature List](https://github.com/heyarnold23/Budgefy/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
 ## [User Stories and Acceptance Criteria]()
