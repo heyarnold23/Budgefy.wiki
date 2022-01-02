@@ -20,6 +20,13 @@
 * UPDATE categories they've created.
 * DELETE categories they've created.
 
-## 3. Light/Dark Mode
+## 3. Preallocated Sub-Budgets
+### Logged in users can:
+* CREATE preallocated sub-budgets from overall balance to spend on a specific category. (Ex. Set aside $200 for groceries from overall balance. When you go to buy groceries, can subtract from that preallocated sub-budget instead of overall balance.)
+* READ preallocated sub-budgets.
+* UPDATE preallocated sub-budgets.
+* DELETE preallocated sub-budgets.
+
+## 4. Light/Dark Mode
 ### Logged in users can:
 * Switch to dark mode or light mode.
